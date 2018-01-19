@@ -50,6 +50,7 @@ composer update
 php artisan key:generate
 
 chmod 777 storage/*
+chmod 777 storage/framework/*
 chmod 777 ./bootstrap/cache/
 
 
